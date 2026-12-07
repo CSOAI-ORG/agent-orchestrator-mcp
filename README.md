@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/agent-orchestrator-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/agent-orchestrator-mcp.html)
 
 # Agent Orchestrator MCP
 
@@ -75,8 +74,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
-
-
 
 ## Configuration
 
